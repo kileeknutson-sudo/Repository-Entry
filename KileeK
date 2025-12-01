@@ -1,0 +1,76 @@
+Knutson, Kilee 
+11/25/25 
+
+Repository Entry 
+
+# (Jasper AI): “AI content automation built for marketers; Unifying your brand voice, connecting your workflows, and automating the entire content lifecycle through intelligent content pipelines.” (Jasper Website) 
+
+*Analysis by Kilee Knutson | Marketing | Fall 2025 
+
+
+# Tool Overview 
+**Provider**: Jasper 
+**Pricing**: Free 7-day trial; Pro-Version $59/month; Business is customized pricing to the business 
+**Core Functionality**: The core functionality of this tool is to assist with all things marketing. It assists in content automation, almost acting as a creative writing generator for content. 
+**Link**: https://www.jasper.ai/
+
+## My Testing Methodology
+Through utilizing the max amount of brand voices I could have with the free 7-day version, I was able to customize the marketing and content assistance with our entrepreneurship team Furever Home, and my uncles franchise brand. I spent time split between both of the brand images, however spent the most amount of time working on the Golden Flame brand image. My brother does the social media and marketing for his brand and I spend multiple hours showing him how to utilize Jasper AI to automate his posting, generate hashtags to get more brand recognition, and assist him through a creative block he was experiencing. I tested the types of files it could read and found that it had a hard time reading a slide deck to insert for part of the brand image for Furever Home. I also had it format different types of social media posts, for example LinkedIn posts, which is something I struggle to create and put much thought into. I also wanted to test its ability to create images that match the post, however the image generation is not as good as gemini pro. 
+
+##Career Relevant Use Cases
+This specific AI tool has a very specific use case of being used with assistance with marketing roles, specifically social media marketing. I also had an interesting experience having a working social media manager and explaining the specific use cases that he would utilize the tool for. I also think that it could be helpful in using yourself as a brand image and creating social media posts for yourself, such as LinkedIn posts, etc. 
+
+### Use Case 1: Social Media Management 
+**Context**: Trying to automate social media content and generating potential post options. It’s also able to customize content to each specific brand's location. 
+**Process**: I first entered a link to the website of the brand I wanted it to create content for, as well as putting all the locations of the franchises. I then edited the brand voice where I saw fit. I then asked it to create posts that were generalized to the brand, then more specific to future events that were being planned. I then asked it to create an image to match the post to. I wanted it to also plan a social media campaign for the brand 
+**Output**: It produced a small couple sentence post, including hashtags. It then created an image to match the most and also created a full LinkedIn post as well. 
+**Time Saved**: 2 Hours 
+**Quality Assessment**: I think that it created better post/captions then Gemini Pro does. It's more customized to the specific brand imaging, however I’m not certain if that is just a personal issue prompting or because this tool understands the context it needs to create a good social media post. 
+
+###Use Case Number 2: Start-up Marketing
+**Context**: Also trying to automate social media marketing for a start-up that needs more specific marketing efforts, instead of extending the current brand image, but supporting its creation. 
+**Process**: We don’t have an existing website so I imputed some of the information that we created through checkpoint 1 and two and even tried to input the slide deck from our final project into creating the brand image. I prompted it to create a brand image as well as photos and captions that matched. I also had watched a tutorial on how to use the tool and noticed that it can create LinkedIn posts as well and wanted it to create one for me. 
+**Output**: It produced some posts, photos, and even a LinkedIn post. 
+
+**Time Saved**: 2 Hours 
+**Quality Assessment**: I think that the tool produced a good amount of posts, and even showed the benefits of this specific tool through having the brand voice injected into the post. I believe that it's more personalized than a general Gemini post and can be used for helping marketing managers create some ideas for how to plan campaigns. 
+
+### Use Case Number 3: Personal Branding 
+**Context**: I wanted to see if I could use myself as a brand to help mainly with LinkedIn post because I really despise creating them 
+**Process**: Inputted my own personal LinkedIn page to use as context for my brand. I think I copied all the information from my resume to help create a brand image. I then asked it to create a LinkedIn post with the selected brand. 
+**Output**: It created some options for a LinkedIn post for me. 
+**Time Saved**: 2 hours 
+**Quality Assessment**: I don’t think it read my LinkedIn page as well as I wanted it to but I had multiple overlapping information from the text that I added into the brand voice section. 
+
+## Failures and Limitations
+
+###Failure 1: Didn’t read the link to the slide deck into the brand voice.
+**What I tried**: When I was calibrating the brand voice, I wanted to insert all the deliverables that we have completed for class so Jasper had all of the context to create an accurate social media post and LinkedIn post. 
+**Why it failed**: It wasn’t in a format that it could read. I just attached the link to a canva slide deck and it wasn’t able to interpret it. I can understand why it had trouble reading the context of the slides; I related it to the discussion we had with Matt Bartos about creating resumes that are easy to read through AI, and felt that this presentation link was too complex to be scanned through the AI tool. 
+**Screenshots**: Already attached 
+**Lessons Learned**: All the information needs to be in a clear format to read. Even if that means copy and pasting important aspects of the website in the textbox, which is the most effective way to ensure that the AI tool can properly gather the displayed context. 
+
+### Failure 2: Didn’t read my LinkedIn Page Effectively
+**What I tried**: When calibrating my personal brand voice for my LinkedIn post I wanted it to create, I inserted a link to my LinkedIn and didn’t feel like it was able to read all the context on the website 
+**Why it failed**: I noticed that I gave it overlapping information from my LinkedIn page and my resume that I provided and it mainly used the information in my resume to create the post. I believe this is due to my resume being formatted in a way that is easily read through AI tools like this one and my LinkedIn page is more advanced and information is not as easily located. 
+**Lessons Learned**: I learned similarly to the last failure, that there are types of formatting that are more difficult for the AI tools to understand. In order for it to create a more improved brand voice, the text needs to be in an accessible manner for the AI to understand. 
+
+## Skill Code Analysis 
+
+### Challenge 
+I think this skill can help overcome some creative challenges that overcomes most people in positions that create original content, specifically in marketing. I can also see the opposite through this tool not enabling people to work through creative shortcomings on their own. I can also see this tool replacing the need for people to be creative. 
+### Complexity 
+This doesn’t eliminate the need for a human because they still need to do physical work of submitting the post to whichever platform. With all of these tools that help to automate processes there is room for people to just fully use the tool instead of doing their original work. I think this tool can be helpful to generate ideas and should be used in that sense, rather than to copy and paste into social media. 
+### Connection 
+It can change the collaboration aspect of marketing roles if only solely used by someone that has exchanged this tool for collaboration. People might resort to a tool like this rather than collaborating if they struggle with interpersonal communication. 
+
+## Bottom Line 
+**Who should use this tool**: Marketing managers, small marketing teams 
+**Who should avoid this tool**: Lower level employees on a marketing team 
+**Hidden Cost**: Time learning how to use the interface and watching tutorials. It's visually a lot different than Chat GBT or Gemini and it can take time to adjust to the different style. 
+**My Verdict**: I would recommend marketing managers to use the tool when struggling to create original content. I think outside of this specific role, there are not a whole lot of use cases that I can see justifying for the high price tag. 
+
+##Evidence Gallery 
+Check all the screenshots provided 
+Tutorial Link: https://youtu.be/vs8l1xWwYqo?si=_XjgHmtzvZlQBOFb
+Comparable tool: Canva AI 
